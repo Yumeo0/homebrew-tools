@@ -13,6 +13,12 @@ tap "yumeo/tools"
 brew "<formula>"
 ```
 
+## Available Tools
+
+| Formula | Description | Original Repository |
+|---------|-------------|---------------------|
+| `sun` | The C++ build system that just works | [calamity-inc/Sun](https://github.com/calamity-inc/Sun) |
+
 ## Documentation
 
 `brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
