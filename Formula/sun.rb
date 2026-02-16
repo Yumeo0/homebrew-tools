@@ -1,5 +1,5 @@
 class Sun < Formula
-  desc "The C++ build system that just works"
+  desc "C++ build system that just works"
   homepage "https://github.com/calamity-inc/Sun"
   url "https://github.com/calamity-inc/Sun/archive/refs/tags/0.5.0.tar.gz"
   sha256 "e8a2b1e07412a008852d3a9faf0074096129ca35cca515bf9c7d6b10e582c262"
@@ -34,6 +34,6 @@ class Sun < Formula
   end
 
   test do
-    system "#{bin}/sun", "--help"
+    system bin/"sun", "--help"
   end
 end
